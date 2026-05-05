@@ -1,0 +1,20 @@
+[project]
+name = "transcrib"
+version = "0.1.0"
+description = "Open-source lite tool for YouTube, audio, and video transcription with readable transcripts and summaries."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx==0.28.1",
+    "loguru==0.7.3",
+    "openai==2.34.0",
+    "python-dotenv==1.2.2",
+    "tqdm==4.67.3",
+    "yt-dlp==2026.3.17",
+]
+
+[project.scripts]
+transcrib = "main:main"
+
+[tool.uv]
+package = false
